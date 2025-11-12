@@ -1,0 +1,60 @@
+<script>
+
+    /*
+    ●1. doua variabile “a“ si “b“ de tip numeric care sa fie verificate cu o conditie (IF)
+    ○ verifica daca a>b atunci sa se afiseze ca "Numarul a este mai mare decat b.";
+    ○ daca a<b sa se afiseze "Nu este indeplinita conditia a>b.";
+    
+    */
+    console.log(1);
+    let a = 2;
+    let b = 3;
+    if (a > b) {
+        console.log("Numarul", a, "este mai mare decat", b, ".");
+    }
+    else {
+        console.log("Nu este indeplinita conditia", a, ">", b, ".");
+    }
+
+    /*
+    ●2. se da urmatorul array: masini=["bmw", "dacia", "mercedes", "lancia"]
+    ○ afiseaza in consola fiecare masina in felul urmator "Masina cu numarul 1 este
+    bmw." apoi "Masina cu numarul 2 este dacia." si asa mai departe; atentie la
+    afisare, masina de pe pozitia 0 trebuie sa apara in consola cu numarul 1,
+    masina cu pozitia 1 trebuie sa apara in consola cu numarul 2… Adica
+    numarul afisat in consola este +1 fata de pozitia din array.
+    */
+    console.log(2);
+    masini = ["bmw", "dacia", "mercedes", "lancia"];
+    for (i = 0; i < 4; i++) {
+        console.log("Masina cu numarul", i + 1, "este", masini[i], ".");
+    }
+    /*
+    ● o functie care primeste 2 parametrii numerici si afiseaza produsul lor in consola asa:
+    "Produsul numerelor este X.";
+    */
+    console.log(3);
+    Produs = (a, b) => {
+        console.log("Produsul numerelor este", a * b);
+    }
+    Produs(3, 5);
+    /*
+    ● o functie care primeste ca parametru un nume si sexul persoanei (in format string de
+    genul m sau f) iar apoi afiseaza in consola "Salut domnule/doamna X." - domnule
+    sau doarmna o sa fie afisat pe baza sexului;
+    */
+    console.log(4);
+    SalutPoliticos = (nume, sex) => {
+
+        if (sex == "m") {
+            console.log("Salut domnule", nume);
+        }
+        else if (sex == "f") {
+            console.log("Salut doamna", nume);
+        }
+
+    }
+    SalutPoliticos("Ion", "m");
+    SalutPoliticos("Maria", "f");
+
+</script>

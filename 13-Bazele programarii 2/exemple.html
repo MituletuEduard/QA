@@ -1,0 +1,65 @@
+<script>
+
+a = 0;
+b = 1;
+if(a < b){
+    console.log("B este numarul mai mare");
+}
+else{
+    console.log("A este numarul mai mare");
+}
+
+animale = ["caine","pisica","melc"]
+for(i = 0; i < 3; i++){
+    console.log("Animalul este",animale[i])
+}
+
+function salut(n){
+    console.log("salut",n);
+}
+
+salut("frate");
+
+function impartire(a,b){
+    console.log("Impartirea e = "+ a/b);
+}
+impartire(8,4);
+
+function datePersonale(nume, varsta, angajat){
+    let a;
+    if(angajat == true){
+        a = "angajat";
+    }
+    else{
+        a ="somer";
+    }
+    console.log(nume + " are varsta de "+ varsta + " ani si este "+ a);
+}
+
+datePersonale("Maria",23,true);
+datePersonale("Dorel",25,false);
+
+//functie in obiect
+let caine = {
+    numeCaine:"Rex",
+    rasa: "pitbull",
+    varsta: 9,
+    culoare: "negru",
+    activitate: ["alearga", "mananca","prinde mingea"],
+    sex: "m",
+    pegigree:false,
+    salut: function(){
+        console.log("Salut");
+    }
+};
+caine.salut();
+
+
+
+
+
+
+
+
+
+</script>

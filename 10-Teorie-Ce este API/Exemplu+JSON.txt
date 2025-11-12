@@ -1,0 +1,49 @@
+https://www.techtarget.com/whatis/definition/API-key
+
+Aici e un exemplu de raspuns in format JSON. Uita-te peste el si asigura-te ca ai inteles diferenta dintre cheie si valoare.
+De exemplu, "lon" e o cheie si "-0.1257" este valoare sa.
+
+
+{
+   "coord":{
+      "lon":-0.1257,
+      "lat":51.5085
+   },
+   "weather":[
+      {
+         "id":803,
+         "main":"Clouds",
+         "description":"broken clouds",
+         "icon":"04d"
+      }
+   ],
+   "base":"stations",
+   "main":{
+      "temp":285.32,
+      "feels_like":281.52,
+      "temp_min":285.15,
+      "temp_max":285.37,
+      "pressure":1020,
+      "humidity":66
+   },
+   "visibility":10000,
+   "wind":{
+      "speed":4.12,
+      "deg":250
+   },
+   "clouds":{
+      "all":75
+   },
+   "dt":1616593184,
+   "sys":{
+      "type":1,
+      "id":1414,
+      "country":"GB",
+      "sunrise":1616565227,
+      "sunset":1616609974
+   },
+   "timezone":0,
+   "id":2643743,
+   "name":"London",
+   "cod":200
+}

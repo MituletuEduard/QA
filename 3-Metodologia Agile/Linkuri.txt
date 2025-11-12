@@ -1,0 +1,5 @@
+Cum faci cont jira:https://www.youtube.com/watch?v=gJEFtOJRZIk
+Ce e agile:https://www.agilealliance.org/agile101/
+
+
+Tema rezolvate pe JIRA:https://softwaretestingbootcamp092023.atlassian.net/jira/software/projects/TP/boards/4/backlog?epics=visible&selectedIssue=TP-3

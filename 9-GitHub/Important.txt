@@ -1,0 +1,13 @@
+git add
+git commit
+git push
+git pull
+git checkout
+daca lucrezi singur
+
+git add
+git commit
+git pull
+git push
+git checkout
+daca lucrezi la comun
